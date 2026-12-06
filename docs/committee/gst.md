@@ -2,7 +2,7 @@
 title: GST determinations
 description: 
 published: true
-date: 2026-11-20T10:24:01.548Z
+date: 2026-12-06T17:51:06.539Z
 tags: restricted-committee, gst
 editor: markdown
 dateCreated: 2026-11-18T06:18:35.173Z
@@ -84,7 +84,9 @@ TODO: Market research and justification when it next comes up - our classes are 
 
 e.g. Arduino U
 
-TODO: Classification and justification
+**GST Free**
+
+All pricing sits at or below casual rates detailed below
 
 #### Event space
 
@@ -99,7 +101,7 @@ Existing:
 
 ### Casual usage
 
-TODO: Research
+**GST Free** ([Justification](/docs/committee/gst/non-commercial/casual))
 
 ### Rehearsal room
 

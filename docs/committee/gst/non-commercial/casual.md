@@ -2,8 +2,8 @@
 title: Day Pass
 description: 
 published: true
-date: 2026-12-06T17:48:01.191Z
-tags: 
+date: 2026-12-06T17:48:24.813Z
+tags: restricted-committee, gst
 editor: markdown
 dateCreated: 2026-12-06T17:48:01.191Z
 ---

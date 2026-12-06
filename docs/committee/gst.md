@@ -2,7 +2,7 @@
 title: GST determinations
 description: 
 published: true
-date: 2026-12-06T17:51:06.539Z
+date: 2026-12-06T17:52:59.687Z
 tags: restricted-committee, gst
 editor: markdown
 dateCreated: 2026-11-18T06:18:35.173Z
@@ -117,9 +117,9 @@ Non-commercial supply, **GST free** ([Justification](/docs/committee/gst/non-com
 
 As bar sales are sold with the intention of consumption on the premises sales **incur GST** *regardless* of whether the item would be GST free when sold at a supermarket.
 
-The exception is the following items which have been determined to be non-commercial and are **GST free**
+The exception is the following items which have been determined to be non-commercial and are **GST free** provided the sale was after the migrating to our new point of sale system (1st November 2026)
 
-* TODO: items+justification
+* N/A
 
 ### Skip contributions
 

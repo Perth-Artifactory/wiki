@@ -2,15 +2,15 @@
 title: Membership
 description: 
 published: true
-date: 2026-11-20T10:17:20.803Z
+date: 2026-12-07T01:49:20.009Z
 tags: restricted-committee, gst
 editor: markdown
 dateCreated: 2026-11-18T14:23:58.419Z
 ---
 
-| Supply | Current determined market value | Test used | Last updated | Last relied upon |
+| Supply | Current determined market value | Test used | Last updated | Last relied upon | Xero auth code |
 | - | - | - | - | - |
-| Membership | $407.85/mo | Similar supply | 2026-11-18 | Current |
+| Membership | $407.85/mo | Similar supply | 2026-11-18 | Current | `GST/Membership` |
 
 ## Market
 

@@ -2,15 +2,15 @@
 title: Event space (with tool usage)
 description: 
 published: true
-date: 2026-11-19T04:03:49.517Z
+date: 2026-12-07T01:49:19.239Z
 tags: restricted-committee, gst
 editor: markdown
 dateCreated: 2026-11-18T16:46:13.577Z
 ---
 
-| Supply | Current determined market value | Test used | Last updated | Last relied upon |
+| Supply | Current determined market value | Test used | Last updated | Last relied upon | Xero auth code |
 | - | - | - | - | - |
-| Event space that allows tool usage | See below | Same supply | 2026-11-18 | Current |
+| Event space that allows tool usage | See below | Same supply | 2026-11-18 | Current | `GST/ExtEvent` |
 
 ## Market
 

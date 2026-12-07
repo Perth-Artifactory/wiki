@@ -2,15 +2,15 @@
 title: Day Pass
 description: 
 published: true
-date: 2026-12-06T17:48:24.813Z
+date: 2026-12-07T01:49:18.388Z
 tags: restricted-committee, gst
 editor: markdown
 dateCreated: 2026-12-06T17:48:01.191Z
 ---
 
-| Supply | Current determined market value | Test used | Last updated | Last relied upon |
+| Supply | Current determined market value | Test used | Last updated | Last relied upon | Xero auth code |
 | - | - | - | - | - |
-| Casual workshop access | $82.50 | Similar supply | 2026-12-07 | Current |
+| Casual workshop access | $82.50 | Similar supply | 2026-12-07 | Current | `GST/Casual` |
 
 ## Market
 

@@ -2,7 +2,7 @@
 title: GST determinations
 description: 
 published: true
-date: 2026-12-06T17:52:59.687Z
+date: 2026-12-07T05:26:09.320Z
 tags: restricted-committee, gst
 editor: markdown
 dateCreated: 2026-11-18T06:18:35.173Z
@@ -14,7 +14,7 @@ dateCreated: 2026-11-18T06:18:35.173Z
 
 > This document has been prepared by a non tax professional for internal use. It has not been reviewed by a Registered BAS/Tax Agent.
 >
-> The contents of this page are specific to the structure of Perth Artifactory Inc. They deliberately omit considerations that do not apply to our specific situation and cannot be meaingfully applied to another organisation.
+> The contents of this page are specific to the structure of Perth Artifactory Inc. They deliberately omit considerations that do not apply to our specific situation and cannot be meaningfully applied to another organisation.
 {.is-warning}
 
 
@@ -175,4 +175,4 @@ Only **incur GST** when we have a receipt stating as such otherwise **GST free**
 
 ### Volunteer food
 
-Typicall **incurs GST** because most volunteer food is takeway. Check the receipt if it's from a supermarket etc.
+Typically **incurs GST** because most volunteer food is takeaway/hot food. Check the receipt if it's from a supermarket etc.

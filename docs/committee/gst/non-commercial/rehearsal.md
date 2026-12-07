@@ -2,15 +2,15 @@
 title: Rehearsal space
 description: 
 published: true
-date: 2026-11-19T05:03:25.112Z
+date: 2026-12-07T01:49:20.704Z
 tags: restricted-committee, gst
 editor: markdown
 dateCreated: 2026-11-19T05:03:25.112Z
 ---
 
-| Supply | Current determined market value | Test used | Last updated | Last relied upon |
+| Supply | Current determined market value | Test used | Last updated | Last relied upon | Xero auth code |
 | - | - | - | - | - |
-| Rehearsal space | $80/session | Same supply | 2026-11-19 | Q4 2025 |
+| Rehearsal space | $80/session | Same supply | 2026-11-19 | Q4 2025 | `GST/Band` |
 
 ## Market
 

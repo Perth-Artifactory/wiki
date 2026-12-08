@@ -325,7 +325,7 @@ Updates from subcommittees - discussions or requests for action.
 
 ### 3D Printers Subcommittee
 
-> 3D Printers Subcommittee: Tom White (chair), Fletcher Boyd, Penny Wood, Ross Minney, Sophie Blackwood
+> 3D Printers Subcommittee: Tom White (chair), Fletcher Boyd, Penny Wood, Sophie Blackwood
 {.is-info}
 
 

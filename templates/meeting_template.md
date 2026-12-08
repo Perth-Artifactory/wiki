@@ -1,5 +1,5 @@
 ---
-title: "yyyy-mm-dd"
+title: 'yyyy-mm-dd'
 description: 
 published: true
 date: 2025-03-28T06:56:32.519Z
@@ -25,7 +25,6 @@ The table of contents on the left side of the page forms the agenda of this meet
 * Present: REMOVE NOT PRESENT
     * Allan Clarke
     * Anna Whitlock
-    * Ben Connor
     * Fletcher Boyd
 	* Jack Hou
     * Lewis Peaty
@@ -206,7 +205,9 @@ If there is a future request to attend, these amounts will need to be paid.
 >
 > Populate using information from [Member Portal - Admin Tools - Subscriptions - Approvals](https://members.artifactory.org.au/admin/subscriptions/approvals). There's an "Export Markdown" button at the top.
 >
-> After the meeting, go into Member Portal and process the approvals.
+> Decisions are recorded live in the portal as they're made at the meeting.
+>
+> The tool can export those decisions back into markdown format for minuting.
 {.is-info}
 
 | Motion Text | Moved by    | Seconded by       | Status            |
@@ -324,7 +325,7 @@ Updates from subcommittees - discussions or requests for action.
 
 ### 3D Printers Subcommittee
 
-> 3D Printers Subcommittee: Tom White (chair), Fletcher Boyd, Penny Wood, Ross Minney, Sophie Murday
+> 3D Printers Subcommittee: Tom White (chair), Fletcher Boyd, Penny Wood, Ross Minney, Sophie Blackwood
 {.is-info}
 
 
@@ -335,7 +336,7 @@ Updates from subcommittees - discussions or requests for action.
   
 ### Grants Subcommittee
 
-> Grants Subcommittee: Tom White (chair), Fletcher Boyd, Penny Wood, Ross Minney, Sophie Murday
+> Grants Subcommittee: Anna Whitlock (chair), Penny Wood
 {.is-info}
 
 
